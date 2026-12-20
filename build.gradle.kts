@@ -25,6 +25,7 @@ application {
 
 tasks.test {
     useJUnitPlatform()
+    outputs.upToDateWhen { false }
 }
 
 tasks.jacocoTestReport {
